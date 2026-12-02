@@ -1,3 +1,14 @@
+## 1.111.4 (2026-12-01)
+
+### Dependency updates
+
+- update dependency se.bjurr.violations:violations-lib to v3.0.4 (#49) ([57ebf](https://github.com/tomasbjerre/violation-comments-lib/commit/57ebf235cc5bbdd) renovate[bot])  
+- update dependency gradle to v9.9.3 (#48) ([172b0](https://github.com/tomasbjerre/violation-comments-lib/commit/172b0dc25637c17) renovate[bot])  
+- update dependency gradle to v9.9.2 (#47) ([15e2e](https://github.com/tomasbjerre/violation-comments-lib/commit/15e2e4494069cfc) renovate[bot])  
+- update dependency gradle to v9.9.1 (#46) ([8d905](https://github.com/tomasbjerre/violation-comments-lib/commit/8d9054b3c7623b9) renovate[bot])  
+- update dependency gradle to v9.9.0 (#45) ([2dca6](https://github.com/tomasbjerre/violation-comments-lib/commit/2dca6a8ebcaf879) renovate[bot])  
+- update dependency com.github.jknack:handlebars to v4.5.8 (#44) ([022de](https://github.com/tomasbjerre/violation-comments-lib/commit/022dede9ceb3cd3) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-jar to v2.4.5 (#43) ([12eec](https://github.com/tomasbjerre/violation-comments-lib/commit/12eecc4278dfe82) renovate[bot])  
 ## 1.111.3 (2026-10-30)
 
 ### Dependency updates
