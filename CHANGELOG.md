@@ -1,3 +1,14 @@
+## 1.111.5 (2026-12-14)
+
+### Bug Fixes
+
+-  require a path-segment boundary when matching a violation's file to a changed file ([60ce8](https://github.com/tomasbjerre/violation-comments-lib/commit/60ce8a126b8f270) Tomas Bjerre)  
+
+### Dependency updates
+
+- update dependency com.github.jknack:handlebars to v4.6.0 (#53) ([101f1](https://github.com/tomasbjerre/violation-comments-lib/commit/101f1a9c2508042) renovate[bot])  
+- update dependency gradle to v9.9.4 (#52) ([43a36](https://github.com/tomasbjerre/violation-comments-lib/commit/43a36dd1f038202) renovate[bot])  
+- update dependency se.bjurr.violations:violations-lib to v3.0.5 (#50) ([e701d](https://github.com/tomasbjerre/violation-comments-lib/commit/e701de44e2e6e47) renovate[bot])  
 ## 1.111.4 (2026-12-01)
 
 ### Dependency updates
