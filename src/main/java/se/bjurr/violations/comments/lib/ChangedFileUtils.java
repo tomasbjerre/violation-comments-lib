@@ -24,10 +24,29 @@ public final class ChangedFileUtils {
     for (final ChangedFile providerFile : files) {
       String violationFile = violation.getFile();
       String fileFile = providerFile.getFilename();
-      if (violationFile.endsWith(fileFile) || fileFile.endsWith(violationFile)) {
+      if (endsWithPathSegment(violationFile, fileFile)
+          || endsWithPathSegment(fileFile, violationFile)) {
         return ofNullable(providerFile);
       }
     }
     return empty();
+  }
+
+  /**
+   * Like {@link String#endsWith(String)}, but requires the match to start on a path-segment
+   * boundary. Without this, a plain {@code endsWith} on {@code "some_file.py"} and {@code
+   * "file.py"} matches even though they are different files, because {@code "file.py"} is a literal
+   * suffix of {@code "some_file.py"} with no path separator between them.
+   */
+  private static boolean endsWithPathSegment(final String longer, final String shorter) {
+    if (!longer.endsWith(shorter)) {
+      return false;
+    }
+    final int boundaryIndex = longer.length() - shorter.length();
+    if (boundaryIndex == 0) {
+      return true;
+    }
+    final char boundaryChar = longer.charAt(boundaryIndex - 1);
+    return boundaryChar == '/' || boundaryChar == '\\';
   }
 }
