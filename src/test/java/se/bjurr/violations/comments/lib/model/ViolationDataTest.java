@@ -26,7 +26,6 @@ public class ViolationDataTest {
 
   @Test
   public void testThatFileNameCanBeExtractedWhenNoSlashes() {
-    ;
     final ViolationData violationData =
         new ViolationData(
             violationBuilder() //
